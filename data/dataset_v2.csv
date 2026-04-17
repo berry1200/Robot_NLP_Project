@@ -1,0 +1,1101 @@
+sentence,label
+Move to the table,MOVE
+Move to the door,MOVE
+Move to the kitchen,MOVE
+Move to the window,MOVE
+Go to the table,MOVE
+Go to the door,MOVE
+Go to the kitchen,MOVE
+Go to the window,MOVE
+Walk to the table,MOVE
+Walk to the door,MOVE
+Walk to the kitchen,MOVE
+Walk to the window,MOVE
+Move forward,MOVE
+Go forward,MOVE
+Step forward,MOVE
+Move ahead,MOVE
+Go ahead,MOVE
+Proceed forward,MOVE
+Move to the chair,MOVE
+Go to the chair,MOVE
+Walk to the chair,MOVE
+Move to the desk,MOVE
+Go to the desk,MOVE
+Walk to the desk,MOVE
+Move to the hallway,MOVE
+Go to the hallway,MOVE
+Walk to the hallway,MOVE
+Approach the table,MOVE
+Approach the door,MOVE
+Head to the kitchen,MOVE
+Go there,MOVE
+Move there,MOVE
+Go over there,MOVE
+Head that way,MOVE
+Move that way,MOVE
+Go forward please,MOVE
+Move a bit,MOVE
+Go a little forward,MOVE
+Step ahead,MOVE
+Move closer,MOVE
+Go closer,MOVE
+Move near the table,MOVE
+Go near the door,MOVE
+Come forward,MOVE
+Shift forward,MOVE
+Move towards it,MOVE
+Go towards it,MOVE
+Move to that place,MOVE
+Go to that place,MOVE
+Walk there,MOVE
+Go over,MOVE
+Move over,MOVE
+Advance forward,MOVE
+Move ahead slowly,MOVE
+Go ahead slowly,MOVE
+Walk forward,MOVE
+Go forward slowly,MOVE
+Move a little ahead,MOVE
+Take a step forward,MOVE
+Go that direction,MOVE
+go to kichen,MOVE
+go to livin room,MOVE
+move to bedrom,MOVE
+go to the dor,MOVE
+go kichen,MOVE
+move livng room,MOVE
+go to the tablee,MOVE
+move to the dooor,MOVE
+go to bathrom,MOVE
+move to the halll,MOVE
+go ther,MOVE
+move ther,MOVE
+go that wayy,MOVE
+mov forward,MOVE
+go frward,MOVE
+move foward,MOVE
+go to the kitchan,MOVE
+move to the rom,MOVE
+go the room,MOVE
+move the kitchen,MOVE
+go to the table near windo,MOVE
+move to window side,MOVE
+go to the livingrum,MOVE
+move toward dor,MOVE
+go toward dor,MOVE
+go to that plase,MOVE
+move little ahead,MOVE
+go little forward,MOVE
+move closer table,MOVE
+go near dor,MOVE
+please go to the kitchen,MOVE
+could you move to the living room,MOVE
+head toward the bedroom,MOVE
+walk to the front door,MOVE
+go stand near the table,MOVE
+move beside the sofa,MOVE
+go toward the hallway,MOVE
+step forward a little,MOVE
+move slightly ahead,MOVE
+proceed to the bathroom,MOVE
+pick up the bottle,PICK
+pick up the book,PICK
+pick up the cup,PICK
+pick up the box,PICK
+pick up the remote,PICK
+grab the bottle,PICK
+grab the book,PICK
+grab the cup,PICK
+grab the box,PICK
+grab the remote,PICK
+lift the bottle,PICK
+lift the book,PICK
+lift the cup,PICK
+lift the box,PICK
+lift the remote,PICK
+collect the bottle,PICK
+collect the book,PICK
+collect the cup,PICK
+collect the box,PICK
+collect the remote,PICK
+take the bottle,PICK
+take the book,PICK
+take the cup,PICK
+take the box,PICK
+take the remote,PICK
+hold the bottle,PICK
+hold the book,PICK
+hold the cup,PICK
+hold the box,PICK
+hold the remote,PICK
+pick that,PICK
+grab that,PICK
+take it,PICK
+lift it,PICK
+get that,PICK
+can you grab it,PICK
+pick this,PICK
+take this,PICK
+grab this,PICK
+hold this,PICK
+get it,PICK
+pick the thing,PICK
+grab the item,PICK
+take the object,PICK
+lift that one,PICK
+pick something,PICK
+grab something,PICK
+take something,PICK
+pick the stuff,PICK
+grab the stuff,PICK
+take that one,PICK
+lift that,PICK
+pick the item,PICK
+grab the object,PICK
+take the bottle there,PICK
+grab the cup there,PICK
+pick that bottle,PICK
+grab that book,PICK
+take that box,PICK
+lift that cup,PICK
+pik up the bottle,PICK
+pck up the book,PICK
+pick up da cup,PICK
+pik up the box,PICK
+pick up the remot,PICK
+grab da bottle,PICK
+grb the book,PICK
+grab the cupp,PICK
+grab the bx,PICK
+grab the remte,PICK
+lif the bottle,PICK
+lift the bok,PICK
+lift the cu,PICK
+lift da box,PICK
+lift the remte,PICK
+collet the bottle,PICK
+colect the book,PICK
+collect the cupp,PICK
+collec the box,PICK
+collect the remte,PICK
+tak the bottle,PICK
+take the bok,PICK
+take da cup,PICK
+take the bx,PICK
+take the remte,PICK
+hold da bottle,PICK
+hold the bok,PICK
+hold the cupp,PICK
+hold the bx,PICK
+hold the remte,PICK
+please pick up the bottle,PICK
+could you grab the book,PICK
+please take the cup,PICK
+can you lift the box,PICK
+would you grab the remote,PICK
+please collect the bottle,PICK
+could you take the book,PICK
+please hold the cup,PICK
+can you pick up the box,PICK
+would you take the remote,PICK
+place the bottle on the table,PLACE
+place the book on the shelf,PLACE
+place the cup on the desk,PLACE
+place the box on the floor,PLACE
+place the remote on the sofa,PLACE
+put the bottle on the table,PLACE
+put the book on the shelf,PLACE
+put the cup on the desk,PLACE
+put the box on the floor,PLACE
+put the remote on the sofa,PLACE
+set the bottle on the table,PLACE
+set the book on the shelf,PLACE
+set the cup on the desk,PLACE
+set the box on the floor,PLACE
+set the remote on the sofa,PLACE
+keep the bottle on the table,PLACE
+keep the book on the shelf,PLACE
+keep the cup on the desk,PLACE
+keep the box on the floor,PLACE
+keep the remote on the sofa,PLACE
+leave the bottle on the table,PLACE
+leave the book on the shelf,PLACE
+leave the cup on the desk,PLACE
+leave the box on the floor,PLACE
+leave the remote on the sofa,PLACE
+drop the bottle on the table,PLACE
+drop the book on the shelf,PLACE
+drop the cup on the desk,PLACE
+drop the box on the floor,PLACE
+drop the remote on the sofa,PLACE
+put it there,PLACE
+place it there,PLACE
+leave it there,PLACE
+set it down,PLACE
+put that there,PLACE
+leave that there,PLACE
+put this down,PLACE
+place that on it,PLACE
+set that down,PLACE
+keep that there,PLACE
+drop it there,PLACE
+leave the item there,PLACE
+put the thing there,PLACE
+place the object there,PLACE
+set it on the table there,PLACE
+put it over there,PLACE
+leave it on that side,PLACE
+put that over there,PLACE
+set it near that,PLACE
+place that near it,PLACE
+leave the cup there,PLACE
+put the bottle there,PLACE
+place the book there,PLACE
+set the box there,PLACE
+keep the remote there,PLACE
+drop that there,PLACE
+leave something there,PLACE
+put something there,PLACE
+place something there,PLACE
+set something there,PLACE
+plce the bottle on the table,PLACE
+place the bok on the shelf,PLACE
+place the cupp on the desk,PLACE
+place the bx on the floor,PLACE
+place the remte on the sofa,PLACE
+put da bottle on the table,PLACE
+put the bok on the shelf,PLACE
+put the cu on the desk,PLACE
+put the bx on the flor,PLACE
+put the remte on sofa,PLACE
+set da bottle on table,PLACE
+set the bok on shelf,PLACE
+set the cupp on desk,PLACE
+set the bx on floor,PLACE
+set the remte on sofa,PLACE
+keep da bottle on table,PLACE
+keep the bok on shelf,PLACE
+keep the cupp on desk,PLACE
+keep the bx on floor,PLACE
+keep the remte on sofa,PLACE
+leave da bottle on table,PLACE
+leave the bok on shelf,PLACE
+leave the cupp on desk,PLACE
+leave the bx on floor,PLACE
+leave the remte on sofa,PLACE
+drop da bottle on table,PLACE
+drop the bok on shelf,PLACE
+drop the cupp on desk,PLACE
+drop the bx on floor,PLACE
+drop the remte on sofa,PLACE
+please put the bottle on the table,PLACE
+could you place the book on the shelf,PLACE
+please set the cup on the desk,PLACE
+can you put the box on the floor,PLACE
+would you leave the remote on the sofa,PLACE
+please drop the bottle on the table,PLACE
+could you keep the book on the shelf,PLACE
+please place the cup on the desk,PLACE
+can you set the box down,PLACE
+would you put the remote there,PLACE
+stop,STOP
+stop moving,STOP
+stop now,STOP
+stop immediately,STOP
+halt,STOP
+halt now,STOP
+freeze,STOP
+freeze now,STOP
+do not move,STOP
+cancel movement,STOP
+stop the robot,STOP
+stop walking,STOP
+stop going forward,STOP
+stop right now,STOP
+pause,STOP
+pause movement,STOP
+abort action,STOP
+abort mission,STOP
+terminate movement,STOP
+end movement,STOP
+hold position,STOP
+stay still,STOP
+remain still,STOP
+stop the action,STOP
+stop everything,STOP
+cease movement,STOP
+cease operation,STOP
+cancel action,STOP
+discontinue movement,STOP
+break movement,STOP
+wait,STOP
+wait there,STOP
+just wait,STOP
+hold on,STOP
+stay,STOP
+stay there,STOP
+don't move,STOP
+dont move,STOP
+no movement,STOP
+that's enough,STOP
+stop it,STOP
+no more,STOP
+stop that,STOP
+you can stop,STOP
+please wait,STOP
+just stop,STOP
+stop please,STOP
+okay stop,STOP
+alright stop,STOP
+stop for now,STOP
+pause there,STOP
+freeze there,STOP
+stay right there,STOP
+remain there,STOP
+hold it,STOP
+hold it there,STOP
+that's fine stop,STOP
+stop here,STOP
+no need move,STOP
+wait here,STOP
+stp,STOP
+stopp,STOP
+sto now,STOP
+stp now,STOP
+haltt,STOP
+freez,STOP
+freze now,STOP
+dont moov,STOP
+do not moov,STOP
+cancel movment,STOP
+stop movment,STOP
+stop the robt,STOP
+stp moving,STOP
+stop go forward,STOP
+pauze,STOP
+pause movment,STOP
+abort acton,STOP
+terminat movement,STOP
+end movment,STOP
+hold positon,STOP
+stay stil,STOP
+remain stil,STOP
+stop everythin,STOP
+cease movment,STOP
+cancel acton,STOP
+discontine movement,STOP
+brake movement,STOP
+no moovement,STOP
+stp immediatly,STOP
+halt immediatly,STOP
+please stop,STOP
+could you stop now,STOP
+please halt,STOP
+can you freeze,STOP
+would you stop moving,STOP
+please pause,STOP
+could you cancel the action,STOP
+please remain still,STOP
+can you hold position,STOP
+would you stop immediately,STOP
+hello,GREET
+hi,GREET
+hey,GREET
+good morning,GREET
+good afternoon,GREET
+good evening,GREET
+hello robot,GREET
+hi robot,GREET
+hey robot,GREET
+greetings,GREET
+nice to meet you,GREET
+how are you,GREET
+how are you doing,GREET
+good to see you,GREET
+welcome,GREET
+welcome robot,GREET
+hello there,GREET
+hi there,GREET
+hey there,GREET
+good day,GREET
+morning,GREET
+afternoon,GREET
+evening,GREET
+pleasure to meet you,GREET
+nice seeing you,GREET
+hello my friend,GREET
+hi my friend,GREET
+hey buddy,GREET
+what's up,GREET
+how is it going,GREET
+yo,GREET
+hiya,GREET
+sup,GREET
+heyy,GREET
+helloo,GREET
+good one,GREET
+hi hi,GREET
+hello again,GREET
+nice,GREET
+good,GREET
+greetings robot,GREET
+hi there robot,GREET
+hey there robot,GREET
+morning robot,GREET
+evening robot,GREET
+afternoon robot,GREET
+hello you,GREET
+hi you,GREET
+hey you,GREET
+good to see,GREET
+nice meeting,GREET
+glad to see you,GREET
+long time no see,GREET
+welcome back,GREET
+hey again,GREET
+hello again robot,GREET
+hi again,GREET
+hey again robot,GREET
+good vibes,GREET
+good seeing you,GREET
+helo,GREET
+heloo,GREET
+helllo,GREET
+hii,GREET
+gud morning,GREET
+good mornin,GREET
+gud afternoon,GREET
+good evenin,GREET
+helo robot,GREET
+hi robt,GREET
+hey robott,GREET
+greeetings,GREET
+how r you,GREET
+how are u,GREET
+hw are you,GREET
+nice to met you,GREET
+welcom,GREET
+welcm robot,GREET
+good dae,GREET
+mornin,GREET
+afternon,GREET
+evenng,GREET
+pleasure to meet u,GREET
+nice seein you,GREET
+hello frend,GREET
+hi frend,GREET
+hey budy,GREET
+whats up,GREET
+how it going,GREET
+hello how are you today,GREET
+hi nice to meet you,GREET
+good morning robot how are you,GREET
+hello it's nice to see you,GREET
+hi there how is your day,GREET
+good afternoon robot,GREET
+hey nice meeting you today,GREET
+hello hope you are fine,GREET
+hi robot good to see you,GREET
+greetings hope you are well,GREET
+help,HELP
+i need help,HELP
+can you help me,HELP
+please help me,HELP
+assist me,HELP
+i need assistance,HELP
+help me please,HELP
+could you assist me,HELP
+i need support,HELP
+give me help,HELP
+i require help,HELP
+help me with this,HELP
+can you assist me,HELP
+i need some help,HELP
+provide assistance,HELP
+offer help,HELP
+help me now,HELP
+i need help now,HELP
+assist me please,HELP
+please assist me,HELP
+can you give me help,HELP
+i need guidance,HELP
+guide me,HELP
+help me understand,HELP
+i need instructions,HELP
+show me what to do,HELP
+support me,HELP
+i am stuck help me,HELP
+i need your help,HELP
+please provide help,HELP
+help me,HELP
+need help,HELP
+assist,HELP
+support,HELP
+guidance,HELP
+can you help,HELP
+please help,HELP
+i'm stuck,HELP
+i am stuck,HELP
+i don't know what to do,HELP
+what should i do,HELP
+help with this,HELP
+i need advice,HELP
+show help,HELP
+give support,HELP
+i need direction,HELP
+help here,HELP
+any help,HELP
+need assistance,HELP
+help quickly,HELP
+assist here,HELP
+please support,HELP
+can you guide,HELP
+guide me please,HELP
+help now,HELP
+i require assistance,HELP
+i need explanation,HELP
+explain please,HELP
+give guidance,HELP
+help urgently,HELP
+hlep,HELP
+helpp,HELP
+hep me,HELP
+i ned help,HELP
+i need hlp,HELP
+can u help me,HELP
+plese help me,HELP
+asist me,HELP
+i ned assistance,HELP
+help me plese,HELP
+coud you assist me,HELP
+i need suport,HELP
+giv me help,HELP
+i requre help,HELP
+help me wit this,HELP
+assist me plese,HELP
+i need gudance,HELP
+gide me,HELP
+help me understnd,HELP
+i need instructons,HELP
+sho me what to do,HELP
+suport me,HELP
+i am stck help me,HELP
+pleas provide help,HELP
+nead help,HELP
+help quikly,HELP
+asist here,HELP
+i need explanaton,HELP
+explain plese,HELP
+help urgntly,HELP
+could you please help me,HELP
+would you assist me please,HELP
+i would appreciate some help,HELP
+can you guide me please,HELP
+please provide some assistance,HELP
+could you support me,HELP
+i really need your help,HELP
+please show me how,HELP
+can you explain this to me,HELP
+i would like some help,HELP
+cancel the action,CANCEL
+cancel the task,CANCEL
+cancel the command,CANCEL
+cancel it,CANCEL
+cancel everything,CANCEL
+abort the task,CANCEL
+abort the action,CANCEL
+abort the command,CANCEL
+undo the action,CANCEL
+undo the last command,CANCEL
+reverse the action,CANCEL
+stop and cancel,CANCEL
+terminate the task,CANCEL
+terminate the action,CANCEL
+end the task,CANCEL
+delete the command,CANCEL
+remove the action,CANCEL
+clear the command,CANCEL
+reset the task,CANCEL
+discard the action,CANCEL
+cancel current operation,CANCEL
+abort current operation,CANCEL
+stop and abort,CANCEL
+undo that,CANCEL
+cancel previous command,CANCEL
+cancel last action,CANCEL
+abort mission,CANCEL
+terminate mission,CANCEL
+reset everything,CANCEL
+cancel process,CANCEL
+cancel,CANCEL
+abort,CANCEL
+undo,CANCEL
+never mind,CANCEL
+forget it,CANCEL
+stop that,CANCEL
+don't do that,CANCEL
+dont do that,CANCEL
+leave it,CANCEL
+ignore that,CANCEL
+scratch that,CANCEL
+cancel it now,CANCEL
+abort it,CANCEL
+undo that please,CANCEL
+cancel please,CANCEL
+abort please,CANCEL
+just cancel,CANCEL
+no need,CANCEL
+no need that,CANCEL
+stop it and cancel,CANCEL
+forget that,CANCEL
+cancel this,CANCEL
+abort this,CANCEL
+undo this,CANCEL
+clear that,CANCEL
+reset that,CANCEL
+remove that,CANCEL
+stop and undo,CANCEL
+drop that action,CANCEL
+cancel for now,CANCEL
+canel the action,CANCEL
+cancel the acton,CANCEL
+cancel the tsk,CANCEL
+cancle it,CANCEL
+abort the tsk,CANCEL
+abrt the action,CANCEL
+undo the acton,CANCEL
+reverese the action,CANCEL
+terminte the task,CANCEL
+end the tsk,CANCEL
+delte the command,CANCEL
+remve the action,CANCEL
+cleer the command,CANCEL
+resett the task,CANCEL
+disard the action,CANCEL
+canel current operation,CANCEL
+abort curent operation,CANCEL
+stop and abrt,CANCEL
+undo tha,CANCEL
+cancle previous command,CANCEL
+cancel last acton,CANCEL
+abrt mission,CANCEL
+terminat mission,CANCEL
+resett everything,CANCEL
+canel process,CANCEL
+nevermind,CANCEL
+forgt it,CANCEL
+ignre that,CANCEL
+scrath that,CANCEL
+cancel for nw,CANCEL
+could you cancel the task,CANCEL
+please cancel the action,CANCEL
+would you abort the command,CANCEL
+please undo the last action,CANCEL
+can you reset the task,CANCEL
+please terminate the operation,CANCEL
+could you stop and cancel,CANCEL
+i would like to cancel that,CANCEL
+please ignore the previous command,CANCEL
+can you cancel it please,CANCEL
+goodbye,GOODBYE
+bye,GOODBYE
+see you later,GOODBYE
+see you,GOODBYE
+farewell,GOODBYE
+bye robot,GOODBYE
+goodbye robot,GOODBYE
+see you soon,GOODBYE
+talk to you later,GOODBYE
+catch you later,GOODBYE
+have a nice day,GOODBYE
+have a good day,GOODBYE
+good night,GOODBYE
+take care,GOODBYE
+bye for now,GOODBYE
+i am leaving,GOODBYE
+i am going now,GOODBYE
+end conversation,GOODBYE
+finish interaction,GOODBYE
+stop conversation,GOODBYE
+we are done,GOODBYE
+that is all,GOODBYE
+closing conversation,GOODBYE
+conversation finished,GOODBYE
+interaction finished,GOODBYE
+goodbye for now,GOODBYE
+see you next time,GOODBYE
+bye bye,GOODBYE
+have a nice evening,GOODBYE
+have a nice night,GOODBYE
+later,GOODBYE
+see ya,GOODBYE
+bye then,GOODBYE
+ok bye,GOODBYE
+alright bye,GOODBYE
+i will go,GOODBYE
+got to go,GOODBYE
+i need to go,GOODBYE
+talk later,GOODBYE
+catch you soon,GOODBYE
+see you around,GOODBYE
+bye now,GOODBYE
+leaving now,GOODBYE
+i'm off,GOODBYE
+i am off,GOODBYE
+end this,GOODBYE
+finish this,GOODBYE
+we are finished,GOODBYE
+that will be all,GOODBYE
+closing now,GOODBYE
+conversation over,GOODBYE
+interaction over,GOODBYE
+alright see you,GOODBYE
+ok see you later,GOODBYE
+good to talk bye,GOODBYE
+nice talking bye,GOODBYE
+done talking,GOODBYE
+i'm done,GOODBYE
+i am done,GOODBYE
+leaving conversation,GOODBYE
+gudbye,GOODBYE
+goodby,GOODBYE
+byee,GOODBYE
+se you later,GOODBYE
+see u later,GOODBYE
+farewel,GOODBYE
+bye robt,GOODBYE
+goodbye robott,GOODBYE
+see you son,GOODBYE
+talk to u later,GOODBYE
+catch u later,GOODBYE
+hav a nice day,GOODBYE
+hav good day,GOODBYE
+good nite,GOODBYE
+tak care,GOODBYE
+bye fr now,GOODBYE
+i am leavin,GOODBYE
+i am goin now,GOODBYE
+end conversaton,GOODBYE
+finish interacton,GOODBYE
+stop conversaton,GOODBYE
+we ar done,GOODBYE
+closing conversaton,GOODBYE
+conversaton finished,GOODBYE
+interacton finished,GOODBYE
+see you nxt time,GOODBYE
+bye bye robot,GOODBYE
+hav nice evenin,GOODBYE
+hav nice nite,GOODBYE
+leavin conversaton,GOODBYE
+thank you goodbye,GOODBYE
+it was nice talking goodbye,GOODBYE
+have a wonderful day goodbye,GOODBYE
+thank you see you later,GOODBYE
+i appreciate your help goodbye,GOODBYE
+goodbye have a great day,GOODBYE
+thanks for your help bye,GOODBYE
+goodbye talk to you later,GOODBYE
+thank you have a nice evening,GOODBYE
+goodbye see you next time,GOODBYE
+hello again my friend,GREET
+dance,DANCE
+start dancing,DANCE
+begin dancing,DANCE
+perform a dance,DANCE
+dance for me,DANCE
+show me a dance,DANCE
+start dance routine,DANCE
+begin dance routine,DANCE
+do a dance,DANCE
+dance now,DANCE
+please dance,DANCE
+could you dance,DANCE
+can you dance,DANCE
+perform your choreography,DANCE
+start choreography,DANCE
+begin choreography,DANCE
+do your routine,DANCE
+perform your routine,DANCE
+start your dance,DANCE
+begin your dance,DANCE
+show your moves,DANCE
+move and dance,DANCE
+let's dance,DANCE
+robot dance,DANCE
+initiate dance,DANCE
+activate dance mode,DANCE
+start performance,DANCE
+begin performance,DANCE
+do a performance,DANCE
+perform now,DANCE
+dance please,DANCE
+execute dance,DANCE
+trigger dance,DANCE
+start the dance,DANCE
+begin the dance,DANCE
+perform dance,DANCE
+show a performance,DANCE
+entertain with dance,DANCE
+dance for entertainment,DANCE
+start entertaining,DANCE
+begin entertaining,DANCE
+show dance routine,DANCE
+execute choreography,DANCE
+start motion routine,DANCE
+initiate choreography,DANCE
+perform movement routine,DANCE
+start dance sequence,DANCE
+begin dance sequence,DANCE
+run dance routine,DANCE
+launch dance mode,DANCE
+activate choreography,DANCE
+begin motion sequence,DANCE
+perform motion sequence,DANCE
+start moving and dancing,DANCE
+begin moving and dancing,DANCE
+do some dancing,DANCE
+show your dance skills,DANCE
+display dance,DANCE
+perform dance moves,DANCE
+start dancing routine,DANCE
+activate dance sequence,DANCE
+trigger choreography,DANCE
+run choreography,DANCE
+begin robot dance,DANCE
+start robot dance,DANCE
+dance routine now,DANCE
+please perform dance,DANCE
+execute dance routine,DANCE
+start body movement,DANCE
+begin body movement,DANCE
+perform body movement,DANCE
+start dance program,DANCE
+run dance program,DANCE
+launch dance routine,DANCE
+perform your dance now,DANCE
+start your choreography,DANCE
+begin your choreography,DANCE
+move to music and dance,DANCE
+show dancing,DANCE
+activate performance,DANCE
+perform automatic dance,DANCE
+initiate movement routine,DANCE
+start entertainment routine,DANCE
+begin entertainment routine,DANCE
+perform fun dance,DANCE
+show fun dance,DANCE
+activate dance action,DANCE
+begin dance action,DANCE
+start dance activity,DANCE
+execute dance activity,DANCE
+perform dance activity,DANCE
+run dance action,DANCE
+launch dance activity,DANCE
+start live performance,DANCE
+begin live performance,DANCE
+perform live dance,DANCE
+play music,PLAY_MUSIC
+start music,PLAY_MUSIC
+begin music,PLAY_MUSIC
+play a song,PLAY_MUSIC
+start a song,PLAY_MUSIC
+begin a song,PLAY_MUSIC
+play the song,PLAY_MUSIC
+start the song,PLAY_MUSIC
+begin the song,PLAY_MUSIC
+play audio,PLAY_MUSIC
+start audio,PLAY_MUSIC
+begin audio,PLAY_MUSIC
+play some music,PLAY_MUSIC
+start music playback,PLAY_MUSIC
+begin music playback,PLAY_MUSIC
+play the track,PLAY_MUSIC
+start the track,PLAY_MUSIC
+begin the track,PLAY_MUSIC
+play sound,PLAY_MUSIC
+start sound,PLAY_MUSIC
+play stored music,PLAY_MUSIC
+play stored song,PLAY_MUSIC
+start stored song,PLAY_MUSIC
+begin stored song,PLAY_MUSIC
+play the playlist,PLAY_MUSIC
+start the playlist,PLAY_MUSIC
+begin playlist,PLAY_MUSIC
+play background music,PLAY_MUSIC
+start background music,PLAY_MUSIC
+play melody,PLAY_MUSIC
+start melody,PLAY_MUSIC
+play a tune,PLAY_MUSIC
+start a tune,PLAY_MUSIC
+play entertainment music,PLAY_MUSIC
+start entertainment music,PLAY_MUSIC
+activate music,PLAY_MUSIC
+activate audio,PLAY_MUSIC
+launch music,PLAY_MUSIC
+launch audio,PLAY_MUSIC
+execute music playback,PLAY_MUSIC
+trigger music,PLAY_MUSIC
+play music now,PLAY_MUSIC
+start music now,PLAY_MUSIC
+begin music now,PLAY_MUSIC
+please play music,PLAY_MUSIC
+could you play music,PLAY_MUSIC
+can you play music,PLAY_MUSIC
+play some audio,PLAY_MUSIC
+start playing music,PLAY_MUSIC
+begin playing music,PLAY_MUSIC
+play music file,PLAY_MUSIC
+start music file,PLAY_MUSIC
+begin music file,PLAY_MUSIC
+play stored audio,PLAY_MUSIC
+start stored audio,PLAY_MUSIC
+begin stored audio,PLAY_MUSIC
+play robot music,PLAY_MUSIC
+start robot music,PLAY_MUSIC
+activate music mode,PLAY_MUSIC
+launch music mode,PLAY_MUSIC
+execute music mode,PLAY_MUSIC
+start sound playback,PLAY_MUSIC
+begin sound playback,PLAY_MUSIC
+play music track,PLAY_MUSIC
+start music track,PLAY_MUSIC
+begin music track,PLAY_MUSIC
+play entertainment audio,PLAY_MUSIC
+start entertainment audio,PLAY_MUSIC
+play dance music,PLAY_MUSIC
+start dance music,PLAY_MUSIC
+begin dance music,PLAY_MUSIC
+play relaxing music,PLAY_MUSIC
+start relaxing music,PLAY_MUSIC
+play sound file,PLAY_MUSIC
+start sound file,PLAY_MUSIC
+activate playback,PLAY_MUSIC
+launch playback,PLAY_MUSIC
+trigger playback,PLAY_MUSIC
+play robot audio,PLAY_MUSIC
+start robot audio,PLAY_MUSIC
+begin robot audio,PLAY_MUSIC
+play music please,PLAY_MUSIC
+play music for me,PLAY_MUSIC
+start music for me,PLAY_MUSIC
+play some song,PLAY_MUSIC
+start some song,PLAY_MUSIC
+play audio now,PLAY_MUSIC
+start audio now,PLAY_MUSIC
+play background song,PLAY_MUSIC
+start background song,PLAY_MUSIC
+play music system,PLAY_MUSIC
+activate audio system,PLAY_MUSIC
+run music playback,PLAY_MUSIC
+start live music,PLAY_MUSIC
+play performance music,PLAY_MUSIC
+begin performance music,PLAY_MUSIC
+go to rest mode,REST
+enter rest mode,REST
+rest now,REST
+go to sleep,REST
+sleep now,REST
+enter sleep mode,REST
+relax now,REST
+go into standby,REST
+enter standby mode,REST
+pause movement,REST
+stop and rest,REST
+rest please,REST
+could you rest,REST
+can you rest,REST
+enter idle mode,REST
+go idle,REST
+switch to rest mode,REST
+activate rest mode,REST
+start rest mode,REST
+begin rest mode,REST
+shut down movement,REST
+stop moving and rest,REST
+relax and rest,REST
+rest yourself,REST
+go into rest state,REST
+enter rest state,REST
+switch to sleep mode,REST
+activate sleep mode,REST
+start sleep mode,REST
+begin sleep mode,REST
+power down movement,REST
+go into low power mode,REST
+enter low power mode,REST
+rest immediately,REST
+sleep immediately,REST
+stop activity and rest,REST
+cease movement and rest,REST
+go to resting position,REST
+enter resting position,REST
+move to rest position,REST
+start resting,REST
+begin resting,REST
+activate rest state,REST
+trigger rest mode,REST
+launch rest mode,REST
+execute rest mode,REST
+initiate rest mode,REST
+go quiet and rest,REST
+be still and rest,REST
+stop actions and rest,REST
+rest robot,REST
+robot rest,REST
+enter inactive mode,REST
+switch to inactive mode,REST
+activate inactive mode,REST
+enter sleep state,REST
+move into sleep state,REST
+start sleep state,REST
+begin sleep state,REST
+pause operations,REST
+halt operations and rest,REST
+enter calm mode,REST
+switch to calm mode,REST
+activate calm mode,REST
+rest system,REST
+shutdown motion,REST
+power down system motion,REST
+stop physical movement,REST
+cease all movement,REST
+enter standby state,REST
+go to standby state,REST
+start standby mode,REST
+begin standby mode,REST
+initiate sleep,REST
+trigger sleep mode,REST
+activate rest action,REST
+begin rest action,REST
+execute rest action,REST
+run rest routine,REST
+launch rest routine,REST
+start rest routine,REST
+begin rest routine,REST
+activate resting routine,REST
+enter passive mode,REST
+switch to passive mode,REST
+go passive,REST
+stop movement now and rest,REST
+go still and rest,REST
+move into resting state,REST
+switch to rest state,REST
+enter quiet mode,REST
+activate quiet mode,REST
+stop robot and rest,REST
+rest immediately now,REST
+enter energy saving mode,REST
+go to energy saving mode,REST
+activate energy saving mode,REST
+dance,DANCE
+start dancing,DANCE
+perform a dance,DANCE
+dance for me,DANCE
+show me a dance,DANCE
+begin dance routine,DANCE
+start choreography,DANCE
+do your dance,DANCE
+perform your routine,DANCE
+move and dance,DANCE
+rest now,REST

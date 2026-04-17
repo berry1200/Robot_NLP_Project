@@ -1,0 +1,145 @@
+timestamp,transcription,interaction_type,asr_confidence,intent,intent_confidence,final_confidence,safety_decision,slots,executed
+2026-04-01 14:57:17,Hello,NORMAL,0.5751,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 14:57:27,Dance.,NORMAL,0.4472,DANCE,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 14:57:37,Rest,NORMAL,0.4443,REST,0.9985,0.9985,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 14:57:43,"Hey, music.",NORMAL,0.4326,GREET,0.9868,0.9868,CONFIRM,"{'location': None, 'object': None}",0
+2026-04-01 14:57:59,Move to the kitchen,NORMAL,0.5815,MOVE,0.999,0.999,EXECUTE,"{'location': 'kitchen', 'object': None}",1
+2026-04-01 14:58:11,Pick the cup.,NORMAL,0.5761,PICK,0.9979,0.9979,EXECUTE,"{'location': None, 'object': 'cup'}",1
+2026-04-01 14:58:17,Dope.,NORMAL,0.4379,GREET,0.7285,0.7285,CLARIFY,"{'location': None, 'object': None}",0
+2026-04-01 14:58:32,Goodbye,NORMAL,0.4289,GOODBYE,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 14:58:57,Hello,NORMAL,0.6233,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 14:59:08,then,NORMAL,0.4199,GOODBYE,0.9908,0.9908,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 14:59:13,BE-,ASR_REJECT,0.009,,,,ASR_REJECT,None,0
+2026-04-01 15:00:15,Blue,NORMAL,0.544,GREET,0.9895,0.9895,CONFIRM,"{'location': None, 'object': None}",0
+2026-04-01 15:00:56,Hello,NORMAL,0.8322,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:01:02,IT'D EN'T!!,ASR_REJECT,0.0341,,,,ASR_REJECT,None,0
+2026-04-01 15:01:16,Rest,NORMAL,0.4784,REST,0.9985,0.9985,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:01:27,Play music,NORMAL,0.5651,PLAY_MUSIC,0.9991,0.9991,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:01:38,Mode to the kitchen,NORMAL,0.5208,MOVE,0.9989,0.9989,EXECUTE,"{'location': 'kitchen', 'object': None}",1
+2026-04-01 15:01:49,Pick the cup.,NORMAL,0.4838,PICK,0.9979,0.9979,EXECUTE,"{'location': None, 'object': 'cup'}",1
+2026-04-01 15:01:56,dope,NORMAL,0.535,GOODBYE,0.5033,0.5033,REPEAT,"{'location': None, 'object': None}",0
+2026-04-01 15:02:10,Bye,NORMAL,0.7134,GOODBYE,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:02:34,Hello,NORMAL,0.5743,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:02:45,Dance,NORMAL,0.4279,DANCE,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:02:51,that,ASR_REJECT,0.0845,,,,ASR_REJECT,None,0
+2026-04-01 15:03:04,Moat to the kitchen,NORMAL,0.5586,MOVE,0.9989,0.9989,EXECUTE,"{'location': 'kitchen', 'object': None}",1
+2026-04-01 15:03:10,Stoke,NORMAL,0.511,STOP,0.9849,0.9849,CONFIRM,"{'location': None, 'object': None}",0
+2026-04-01 15:03:30,Move,NORMAL,0.6871,MOVE,0.9981,0.9981,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:03:37,Link! Favorite performance?,ASR_REJECT,0.0053,,,,ASR_REJECT,None,0
+2026-04-01 15:03:47,Go!,CONTINUATION,0.4657,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:03:55,Kitchen,CONTINUATION,0.529,PENDING_CONTINUATION,,,EXECUTE,"{'location': 'kitchen', 'object': None}",1
+2026-04-01 15:04:11,Please.,NORMAL,0.4972,HELP,0.9887,0.9887,CONFIRM,"{'location': None, 'object': None}",0
+2026-04-01 15:04:29,Pick the car.,NORMAL,0.5739,PICK,0.9927,0.9927,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:04:47,For now...,ASR_REJECT,0.0302,,,,ASR_REJECT,None,0
+2026-04-01 15:04:57,Pick the laptop.,CONTINUATION,0.48,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:05:05,Move to the garden.,CONTINUATION,0.5774,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:05:17,Hello,CONTINUATION,0.8257,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:05:25,Turned,CONTINUATION,0.4005,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-01 15:05:38,"OK, gel?",ASR_REJECT,0.035,,,,ASR_REJECT,None,0
+2026-04-01 15:05:47,Play music.,CONTINUATION,0.5277,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-09 14:26:54,"Hi, now",NORMAL,0.4119,GREET,0.9989,0.4119,REPEAT,"{'location': None, 'object': None}",0
+2026-04-09 14:27:09,Bye,NORMAL,0.7904,GOODBYE,0.9989,0.7904,CLARIFY,"{'location': None, 'object': None}",0
+2026-04-09 14:37:44,Hi,NORMAL,0.7212,GREET,0.9989,0.9156,CLARIFY,"{'location': None, 'object': None}",0
+2026-04-09 14:38:17,Hi.,NORMAL,0.3789,GREET,0.9989,0.8129,CLARIFY,"{'location': None, 'object': None}",0
+2026-04-09 14:38:32,And,NORMAL,0.6715,GREET,0.9953,0.8982,CLARIFY,"{'location': None, 'object': None}",0
+2026-04-09 20:05:58,Hi,NORMAL,0.6328,GREET,0.9989,0.6328,REPEAT,"{'location': None, 'object': None}",0
+2026-04-09 20:17:23,Hi,NORMAL,0.7645,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-09 20:19:12,.,ASR_REJECT,0.0848,,,,ASR_REJECT,None,0
+2026-04-09 20:19:25,Oh,NORMAL,0.6961,GREET,0.9843,0.9843,CONFIRM,"{'location': None, 'object': None}",0
+2026-04-09 20:19:40,Oh,NORMAL,0.5816,GREET,0.9843,0.9843,CONFIRM,"{'location': None, 'object': None}",0
+2026-04-09 20:20:06,Hello,NORMAL,0.8071,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-09 20:23:29,Hello.,NORMAL,0.4395,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-09 20:26:45,Hi.,NORMAL,0.3797,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-09 20:32:59,Hello.,NORMAL,0.382,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-09 20:33:13,then,NORMAL,0.52,GOODBYE,0.9908,0.9908,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-09 20:33:24,Dance.,NORMAL,0.423,DANCE,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-09 20:34:49,I,NORMAL,0.4013,GREET,0.9604,0.9604,CONFIRM,"{'location': None, 'object': None}",0
+2026-04-09 20:53:26,Hi,NORMAL,0.796,GREET,0.9989,0.796,CLARIFY,"{'location': None, 'object': None}",0
+2026-04-09 20:55:47,So,NORMAL,0.5475,GREET,0.9524,0.5475,REPEAT,"{'location': None, 'object': None}",0
+2026-04-09 21:03:16,Been in felt,ASR_REJECT,0.0027,,,,ASR_REJECT,None,0
+2026-04-09 21:03:29,"Yeah, I'm going to. Yeah, I'm going to.",NORMAL,0.3679,GOODBYE,0.9964,0.3679,REPEAT,"{'location': None, 'object': None}",0
+2026-04-09 21:03:41,Hello,NORMAL,0.7877,GREET,0.9989,0.7877,CLARIFY,"{'location': None, 'object': None}",0
+2026-04-09 21:04:13,Done.,NORMAL,0.4344,GOODBYE,0.9988,0.4344,REPEAT,"{'location': None, 'object': None}",0
+2026-04-09 21:04:22,then,NORMAL,0.5316,GOODBYE,0.9908,0.5316,REPEAT,"{'location': None, 'object': None}",0
+2026-04-09 21:04:54,Then,NORMAL,0.5723,GOODBYE,0.9908,0.5723,REPEAT,"{'location': None, 'object': None}",0
+2026-04-09 21:05:01,Hello,NORMAL,0.7239,GREET,0.9989,0.7239,CLARIFY,"{'location': None, 'object': None}",0
+2026-04-09 21:05:10,Play music.,NORMAL,0.4763,PLAY_MUSIC,0.999,0.4763,REPEAT,"{'location': None, 'object': None}",0
+2026-04-10 13:36:01,Bye.,NORMAL,0.4645,GOODBYE,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-10 13:36:25,Hello,NORMAL,0.7567,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-10 13:36:34,then,NORMAL,0.4532,GOODBYE,0.9908,0.9908,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-10 13:37:24,Hello.,NORMAL,0.4286,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-10 13:38:19,Hello.,NORMAL,0.4273,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-10 13:50:49,Hello,NORMAL,0.5525,GREET,0.9989,0.9989,EXECUTE,"{'location': 'unknown', 'object': 'unknown'}",1
+2026-04-10 13:53:54,I,NORMAL,0.6138,GREET,0.9604,0.9604,CONFIRM,"{'location': 'unknown', 'object': 'unknown'}",0
+2026-04-10 13:54:17,Oh,NORMAL,0.6313,GREET,0.9843,0.9843,CONFIRM,"{'location': 'unknown', 'object': 'unknown'}",0
+2026-04-10 13:54:36,Hello,NORMAL,0.7695,GREET,0.9989,0.9989,EXECUTE,"{'location': 'unknown', 'object': 'unknown'}",1
+2026-04-10 13:58:21,I,NORMAL,0.3716,GREET,0.9604,0.9604,CONFIRM,"{'location': 'unknown', 'object': 'unknown'}",0
+2026-04-10 13:58:34,Play music.,NORMAL,0.4761,PLAY_MUSIC,0.999,0.999,EXECUTE,"{'location': 'unknown', 'object': 'unknown'}",1
+2026-04-12 15:16:45,Hi,NORMAL,0.5554,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-12 15:17:00,Hello,NORMAL,0.6919,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-12 15:17:07,Dance!,ASR_REJECT,0.283,,,,ASR_REJECT,None,0
+2026-04-12 15:17:43,Rest now.,NORMAL,0.5333,REST,0.9985,0.9985,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-12 15:17:59,More kitchen,NORMAL,0.5704,MOVE,0.8835,0.8835,CLARIFY,"{'location': 'kitchen', 'object': None}",0
+2026-04-12 15:18:08,Mo Three Two Three,ASR_REJECT,0.0516,,,,ASR_REJECT,None,0
+2026-04-12 15:18:18,Moat cookie chin,ASR_REJECT,0.0259,,,,ASR_REJECT,None,0
+2026-04-12 15:18:26,Move to kitchen,NORMAL,0.546,MOVE,0.999,0.999,EXECUTE,"{'location': 'kitchen', 'object': None}",1
+2026-04-12 15:18:38,the cup,NORMAL,0.4439,PICK,0.9979,0.9979,EXECUTE,"{'location': None, 'object': 'cup'}",1
+2026-04-12 15:18:53,the cup from the kitchen,NORMAL,0.5632,PICK,0.9963,0.9963,EXECUTE,"{'location': 'kitchen', 'object': 'cup'}",1
+2026-04-12 15:19:36,The laptop.,NORMAL,0.493,PICK,0.9972,0.9972,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-12 15:19:49,Pick the laptop.,CONTINUATION,0.5978,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-12 15:20:01,Do space,CONTINUATION,0.4486,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-12 15:20:08,Move to space.,CONTINUATION,0.4568,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-12 15:20:17,Take the book.,CONTINUATION,0.496,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': 'book'}",1
+2026-04-12 15:20:23,Bring the book.,NORMAL,0.5867,PICK,0.9977,0.9977,EXECUTE,"{'location': None, 'object': 'book'}",1
+2026-04-12 15:30:29,Le inflammation..,ASR_REJECT,0.0011,,,,ASR_REJECT,None,0
+2026-04-15 15:30:14,Hi,NORMAL,0.3681,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:30:29,Dan.,ASR_REJECT,0.0829,,,,ASR_REJECT,None,0
+2026-04-15 15:30:39,Ben,ASR_REJECT,0.0832,,,,ASR_REJECT,None,0
+2026-04-15 15:30:46,That's...,ASR_REJECT,0.1255,,,,ASR_REJECT,None,0
+2026-04-15 15:30:59,Hello,NORMAL,0.5678,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:43:54,Hi,NORMAL,0.5995,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:45:03,Hi,NORMAL,0.582,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:47:34,"Hi hello, would you mind move to the kitchen?",NORMAL,0.5376,GREET,0.867,0.867,CLARIFY,"{'location': 'kitchen', 'object': None}",0
+2026-04-15 15:48:12,Move to Cajun,NORMAL,0.4513,MOVE,0.9986,0.9986,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:50:04,"Hi, hello, give me",CONTINUATION,0.4334,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:50:13,"Hi hello, would you mind giving me a dance?",CONTINUATION,0.4614,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:50:25,Hi hello give a dance please.,CONTINUATION,0.4915,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:50:34,Keep those...,ASR_REJECT,0.1688,,,,ASR_REJECT,None,0
+2026-04-15 15:51:17,Hi hello to some dancing,CONTINUATION,0.5022,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:51:30,Zhu Seng Nam Sung,ASR_REJECT,0.0247,,,,ASR_REJECT,None,0
+2026-04-15 15:51:41,Do some dancing.,CONTINUATION,0.4827,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:52:08,"Yes, seems so gentle.",ASR_REJECT,0.0374,,,,ASR_REJECT,None,0
+2026-04-15 15:52:29,Art Dancing,CONTINUATION,0.3757,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:52:35,Start dancing.,CONTINUATION,0.5124,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:52:44,then,CONTINUATION,0.4145,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:52:50,then,CONTINUATION,0.4543,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:52:58,then,CONTINUATION,0.4335,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:53:06,Play music.,CONTINUATION,0.4193,PENDING_CONTINUATION,,,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:53:37,Play music.,NORMAL,0.4138,PLAY_MUSIC,0.999,0.999,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:53:45,There's a ghost lot Hmm... a ghost spot,ASR_REJECT,0.0582,,,,ASR_REJECT,None,0
+2026-04-15 15:53:53,DUNCE,ASR_REJECT,0.1279,,,,ASR_REJECT,None,0
+2026-04-15 15:54:04,Done!,NORMAL,0.3851,GOODBYE,0.9986,0.9986,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:54:15,Don'ts.,NORMAL,0.3966,STOP,0.9967,0.9967,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 15:54:25,This play done,NORMAL,0.624,DANCE,0.9009,0.9009,CLARIFY,"{'location': None, 'object': None}",0
+2026-04-15 15:54:53,Lens,NORMAL,0.3949,GREET,0.915,0.915,CLARIFY,"{'location': None, 'object': None}",0
+2026-04-15 15:55:00,then,ASR_REJECT,0.0331,,,,ASR_REJECT,None,0
+2026-04-15 15:55:26,"Thank you, Jan.",ASR_REJECT,0.0573,,,,ASR_REJECT,None,0
+2026-04-15 16:41:03,Hi.,NORMAL,0.4161,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 17:11:35,Ops...,ASR_REJECT,0.0283,,,,ASR_REJECT,None,0
+2026-04-15 17:11:47,Hello.,NORMAL,0.3733,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 17:12:02,Hello.,NORMAL,0.3775,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 17:14:18,Hello,NORMAL,0.752,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 17:20:05,Hello.,NORMAL,0.3767,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 17:21:07,Hello.,NORMAL,0.4358,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-15 23:13:25,Hello,NORMAL,0.4936,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-17 10:30:12,Hello.,NORMAL,0.4362,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-17 10:32:26,So...,NORMAL,0.4497,GOODBYE,0.9521,0.9521,CONFIRM,"{'location': None, 'object': None}",0
+2026-04-17 10:33:47,Hello?,NORMAL,0.455,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-17 10:34:07,Play dance,ASR_REJECT,0.0528,,,,ASR_REJECT,None,0
+2026-04-17 10:34:33,uisique,ASR_REJECT,0.0181,,,,ASR_REJECT,None,0
+2026-04-17 10:34:39,Play music.,NORMAL,0.4434,PLAY_MUSIC,0.999,0.999,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-17 10:44:17,Hello,NORMAL,0.7597,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-17 10:52:39,Hello.,NORMAL,0.4264,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-17 11:01:02,Hello,NORMAL,0.8167,GREET,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-17 11:01:59,Dance.,NORMAL,0.4981,DANCE,0.9989,0.9989,EXECUTE,"{'location': None, 'object': None}",1
+2026-04-17 11:02:17,Move to space,NORMAL,0.5651,MOVE,0.999,0.999,EXECUTE,"{'location': None, 'object': None}",1
