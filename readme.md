@@ -83,5 +83,5 @@ robot actions caused by misunderstood voice commands.
 
 ## Citation
 If you use this work, please cite:
-James, B. (2026) 'Noise-Resilient NLP for Improved Robot Interaction',
+Jame, B. & Chew, E. (under review) Noise-Resilient NLP for Improved Robot Interaction, International Journal of Social Robotics (Q1/2)
 Under review — International Journal of Social Robotics, Springer.
